@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Santosh Grandhi — AI/ML Engineer</title>
+<meta name="description" content="Portfolio of Grandhi Pavan Sri Santosh — AI/ML Engineering student, CSE (AI & ML), Lovely Professional University." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- progress bar -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">SG<span class="dot">.</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Let's talk</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-bgtext" aria-hidden="true">BUILD</div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="eyebrow-row">
+        <span class="eyebrow">AI/ML ENGINEER</span>
+        <span class="status-badge"><span class="pulse-dot"></span>Available for Internships</span>
+      </div>
+
+      <div class="terminal" id="terminal">
+        <div class="terminal-bar">
+          <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+          <span class="terminal-title">santosh@portfolio ~ %</span>
+        </div>
+        <div class="terminal-body">
+          <div class="term-line"><span class="prompt">&gt;</span> whoami<span class="cursor-hide">_</span></div>
+          <div class="term-output" id="termOutput"></div>
+        </div>
+      </div>
+
+      <p class="hero-para">
+        I'm a Computer Science student specializing in <strong>AI &amp; Machine Learning</strong>,
+        passionate about building intelligent systems that solve real-world problems.
+        From training models to designing the hardware and interfaces around them,
+        I love turning data and ideas into working solutions — one project at a time.
+      </p>
+
+      <div class="hero-tags">
+        <span>User-Centered Builds</span>
+        <span>Data-Driven Thinking</span>
+        <span>Hardware + Software</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="assets/Pavan_Santosh_Grandhi_Resume.pdf" class="resume-btn" download>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v13m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          Download Resume
+        </a>
+      </div>
+
+      <div class="hero-meta">
+        <span class="location">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Based in India
+        </span>
+        <a href="#projects" class="scroll-cue">See selected work ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-frame">
+        <img src="assets/profile.png" alt="Portrait of Grandhi Pavan Sri Santosh" />
+        <div class="frame-glow"></div>
+      </div>
+      <div class="photo-caption">
+        <p class="name-lg">Pavan Sri Santosh<br/>Grandhi</p>
+        <p class="role-sm">B.Tech CSE (AI &amp; ML) — LPU</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT / STAT STRIP ============ -->
+<section class="stats" id="about">
+  <div class="stats-inner">
+    <div class="stat">
+      <span class="stat-num" data-count="2">0</span>
+      <span class="stat-label">Hardware / Software<br/>Projects Built</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num" data-count="6">0</span>
+      <span class="stat-label">Core Languages<br/>&amp; Tools</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num" data-count="4">0</span>
+      <span class="stat-label">Certifications<br/>Completed</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num" data-count="2029">0</span>
+      <span class="stat-label">Expected<br/>Graduation</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section skills" id="skills">
+  <div class="section-head">
+    <span class="section-eyebrow">01 — Toolkit</span>
+    <h2>Skills &amp; Stack</h2>
+    <p class="section-sub">Still growing this list every semester — here's what I currently build with.</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-group">
+      <h3>Languages</h3>
+      <div class="pill-row">
+        <span class="pill">Python</span>
+        <span class="pill">Java</span>
+        <span class="pill">C++</span>
+        <span class="pill">C</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>AI / ML</h3>
+      <div class="pill-row">
+        <span class="pill">Machine Learning Basics</span>
+        <span class="pill">Data Fundamentals</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Web</h3>
+      <div class="pill-row">
+        <span class="pill">HTML</span>
+        <span class="pill">CSS</span>
+        <span class="pill">JavaScript</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Data</h3>
+      <div class="pill-row">
+        <span class="pill">SQL</span>
+        <span class="pill">Databases</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section projects" id="projects">
+  <div class="section-head">
+    <span class="section-eyebrow">02 — Selected Work</span>
+    <h2>Projects</h2>
+    <p class="section-sub">Hardware-meets-software builds from my engineering coursework and hackathons.</p>
+  </div>
+
+  <div class="project-list">
+
+    <article class="project-card">
+      <div class="project-visual fire">
+        <svg viewBox="0 0 200 200" class="project-icon" aria-hidden="true">
+          <path d="M100 20c10 30-10 40-10 60 0 15 10 25 25 25 20 0 35-15 35-35 0-25-20-35-20-55-15 10-20 25-15 40-15-5-20-20-15-35z" fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="M70 110c-15 15-20 30-20 45 0 25 20 45 50 45s50-20 50-45c0-10-3-20-8-28" fill="none" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <span class="project-index">01</span>
+      </div>
+      <div class="project-info">
+        <h3>Automatic Smart Fire-Fighting Trolley</h3>
+        <p class="project-tag-line">AgriShield — Solar-Powered Autonomous Fire Suppression</p>
+        <p class="project-desc">
+          A solar-powered autonomous trolley built to detect and extinguish agricultural
+          fires without human intervention. Flame, temperature, and smoke sensors feed an
+          Arduino Uno controller, which drives the trolley toward the fire and triggers a
+          water pump — with an ESP8266 module reporting status over IoT. Tested in Proteus,
+          the prototype hit <strong>95% detection accuracy within a 3-meter radius</strong>
+          and responded in <strong>under 5 seconds</strong>.
+        </p>
+        <div class="project-tech">
+          <span>Arduino Uno</span><span>Flame Sensors</span><span>ESP8266 / IoT</span><span>Solar Power</span><span>L298N Motor Driver</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reverse">
+      <div class="project-visual waste">
+        <svg viewBox="0 0 200 200" class="project-icon" aria-hidden="true">
+          <path d="M60 70h80l-8 90a10 10 0 0 1-10 9H78a10 10 0 0 1-10-9L60 70Z" fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="M45 70h110M85 55h30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <path d="M90 90v55M110 90v55" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="project-index">02</span>
+      </div>
+      <div class="project-info">
+        <h3>Smart Waste Segregation Monitoring System</h3>
+        <p class="project-tag-line">Smart India Hackathon 2025 — Theme: Save Earth</p>
+        <p class="project-desc">
+          Built for SIH 2025 (Problem Statement SIH25014) with Team Warriors — a smart bin
+          that automatically sorts wet and dry waste using a pyramid-style sorting
+          mechanism driven by servo motors. Ultrasonic sensors track fill levels per
+          compartment, LEDs give visual alerts, and a GSM 900 module notifies civic
+          authorities directly when a bin needs collection — cutting reliance on manual
+          inspection rounds.
+        </p>
+        <div class="project-tech">
+          <span>Arduino Uno</span><span>Ultrasonic Sensors</span><span>Servo Motors</span><span>GSM 900</span><span>Level-Shifting Circuits</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ EDUCATION + CERTS + APPROACH ============ -->
+<section class="section edu" id="education">
+  <div class="edu-grid">
+
+    <div class="edu-col">
+      <span class="section-eyebrow">03 — Background</span>
+      <h2>Education</h2>
+      <div class="edu-item">
+        <div class="edu-year">2025 – 2029</div>
+        <div class="edu-body">
+          <h3>B.Tech, Computer Science Engineering (AI &amp; ML)</h3>
+          <p>Lovely Professional University, Punjab</p>
+        </div>
+      </div>
+
+      <h2 class="cert-heading">Certifications</h2>
+      <ul class="cert-list">
+        <li>
+          <span class="cert-name">Programming Fundamentals using Python — Part 1 &amp; 2</span>
+          <span class="cert-meta">Infosys Springboard · 2026</span>
+        </li>
+        <li>
+          <span class="cert-name">CS105: Introduction to Python</span>
+          <span class="cert-meta">Saylor Academy · 36 hrs · Grade 87.36% · 2026</span>
+        </li>
+        <li>
+          <span class="cert-name">Bharat English Test — Baseline Assessment</span>
+          <span class="cert-meta">FluentEdge AI × LPU · CEFR-Certified · 2026</span>
+        </li>
+        <li>
+          <span class="cert-name">Effective Time Management</span>
+          <span class="cert-meta">Tech Veda · Proctored MOOC · 2025</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="edu-col process-col">
+      <span class="section-eyebrow">04 — Approach</span>
+      <h2>How I Build</h2>
+      <ol class="process-list">
+        <li>
+          <span class="process-num">01</span>
+          <div><h4>Learn</h4><p>Pick up the concept or tool the problem actually needs, not just what's familiar.</p></div>
+        </li>
+        <li>
+          <span class="process-num">02</span>
+          <div><h4>Design</h4><p>Sketch the system — sensors, circuits, or interface — before writing a line of code.</p></div>
+        </li>
+        <li>
+          <span class="process-num">03</span>
+          <div><h4>Build</h4><p>Prototype fast, wire it up, and get something working end-to-end early.</p></div>
+        </li>
+        <li>
+          <span class="process-num">04</span>
+          <div><h4>Test &amp; Iterate</h4><p>Break it, measure it, fix it — repeat until the numbers hold up.</p></div>
+        </li>
+      </ol>
+
+      <blockquote class="pull-quote">
+        "Every pro was once a beginner — I'm just building in public while I learn."
+        <span class="quote-author">— Santosh Grandhi</span>
+      </blockquote>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-left">
+      <span class="section-eyebrow">05 — Get In Touch</span>
+      <h2>Let's build<br/>something together.</h2>
+      <p class="section-sub">
+        I'm currently looking for internships and collaborative projects in AI/ML and
+        software engineering. If something here caught your eye, I'd love to hear from you.
+      </p>
+      <a href="#contact" class="cta-btn" id="freelanceBtn">
+        <span class="pulse-dot small"></span> Available for Internships
+      </a>
+    </div>
+
+    <div class="contact-right">
+      <a class="contact-row" href="mailto:santoshgrandhi09@gmail.com">
+        <span class="contact-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        </span>
+        <span>santoshgrandhi09@gmail.com</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="contact-row" href="https://www.linkedin.com/in/santosh-grandhi-179532372/" target="_blank" rel="noopener">
+        <span class="contact-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V9h4v1.5A5.98 5.98 0 0 1 16 8Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </span>
+        <span>linkedin.com/in/santosh-grandhi-179532372</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="contact-row" href="https://github.com/SantoshGrandhi-hue" target="_blank" rel="noopener">
+        <span class="contact-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.15-1.11-1.46-1.11-1.46-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        </span>
+        <span>github.com/SantoshGrandhi-hue</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bar">
+    <span>© 2026 Pavan Sri Santosh Grandhi</span>
+    <span>Designed &amp; built by Santosh</span>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
